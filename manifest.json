@@ -1,0 +1,10 @@
+{
+  "id": "rocker-gestures",
+  "name": "Rocker Gestures",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Go back and forward in note history with mouse rocker gestures: hold the right button and click left to go back, hold left and click right to go forward.",
+  "author": "XicuM",
+  "authorUrl": "https://github.com/XicuM",
+  "isDesktopOnly": true
+}

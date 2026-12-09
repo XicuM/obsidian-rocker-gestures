@@ -1,0 +1,18 @@
+{
+  "name": "obsidian-rocker-gestures",
+  "version": "1.0.0",
+  "description": "Mouse rocker gestures for back/forward navigation in Obsidian.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "author": "XicuM",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.15.17",
+    "esbuild": "^0.28.2",
+    "obsidian": "latest",
+    "typescript": "^5.8.3"
+  }
+}
