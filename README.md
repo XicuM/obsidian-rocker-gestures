@@ -15,9 +15,7 @@ Desktop only. On Linux and macOS, where the context menu normally opens as soon 
 
 ## Install
 
-From Obsidian: **Settings → Community plugins → Browse**, search for *Rocker Gestures*.
-
-Manually: copy `main.js` and `manifest.json` from the latest release into `<vault>/.obsidian/plugins/rocker-gestures/`, then enable the plugin.
+The plugin is not in the community directory yet. Download `main.js` and `manifest.json` from the [latest release](https://github.com/XicuM/obsidian-rocker-gestures/releases/latest) into `<vault>/.obsidian/plugins/rocker-gestures/`, then enable the plugin.
 
 ## Build
 
